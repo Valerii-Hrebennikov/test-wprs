@@ -1045,7 +1045,10 @@ pub fn editor_registry(ctx: &mut Ctx) -> Result<(Value, Value)> {
         && data["stylesheet"].as_str() != Some(theme.stylesheet)
     {
         if data["stylesheet"].as_str() != Some("twentytwentyfive")
-            || !matches!(theme.stylesheet, "twentytwentyfour" | "twentytwentythree")
+            || !matches!(
+                theme.stylesheet,
+                "twentytwentyfour" | "twentytwentythree" | "healthy-smile"
+            )
         {
             return unsupported("block editor definitions for another theme");
         }
@@ -1125,6 +1128,8 @@ fn registered_block_styles(
         }
         // Twenty Twenty-Three has no functions.php.
         "twentytwentythree" => {}
+        // Healthy Smile has no functions.php; its button styles are CSS classes.
+        "healthy-smile" => {}
         _ => return unsupported("this theme's registered block styles"),
     }
     for source in theme.partials {

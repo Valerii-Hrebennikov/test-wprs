@@ -470,7 +470,30 @@ pub(crate) const TWENTY_TWENTY_FOUR_BLOCK_STYLES: &[(&str, &str)] = &[
     ),
 ];
 
-pub static ALL: [&Bundled; 3] = [
+pub static HEALTHY_SMILE: Bundled = Bundled {
+    stylesheet: "healthy-smile",
+    theme_json: include_str!("../../../wp-content/themes/healthy-smile/theme.json"),
+    partials: &[],
+    style_variations: &[],
+    file: crate::files::healthy_smile,
+    pattern: crate::patterns::healthy_smile,
+    style: Some(ThemeStyle {
+        handle: "healthy-smile-style",
+        path: "style.css",
+        ver: "1.0.0",
+        css: include_str!("../../../wp-content/themes/healthy-smile/style.css"),
+    }),
+    block_styles: &[],
+    block_stylesheets: &[],
+    style_css: include_str!("../../../wp-content/themes/healthy-smile/style.css"),
+    screenshot: "screenshot.png",
+    post_formats: None,
+    editor_styles: &[],
+    data: OnceLock::new(),
+};
+
+pub static ALL: [&Bundled; 4] = [
+    &HEALTHY_SMILE,
     &TWENTY_TWENTY_FIVE,
     &TWENTY_TWENTY_FOUR,
     &TWENTY_TWENTY_THREE,
