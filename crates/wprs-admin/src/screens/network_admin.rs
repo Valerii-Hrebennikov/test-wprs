@@ -1165,6 +1165,7 @@ fn network_site_users(ctx: &mut Ctx, admin: &Admin, query: &str) -> Result<Respo
 
 fn available_theme_slugs() -> Vec<(&'static str, &'static str, &'static str)> {
     let mut list = vec![
+        ("healthy-smile", "Healthy Smile", "1.0.0"),
         ("twentytwentyfive", "Twenty Twenty-Five", "1.4"),
         ("twentytwentyfour", "Twenty Twenty-Four", "1.3"),
         ("twentytwentythree", "Twenty Twenty-Three", "1.6"),

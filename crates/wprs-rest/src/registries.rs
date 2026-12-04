@@ -125,6 +125,7 @@ fn require_bundled_theme<C: RestContext>(
         Value::String(s) if s == b"twentytwentyfive" => TWENTY_TWENTY_FIVE_CATEGORIES,
         Value::String(s) if s == b"twentytwentyfour" => TWENTY_TWENTY_FOUR_CATEGORIES,
         Value::String(s) if s == b"twentytwentythree" => &[],
+        Value::String(s) if s == b"healthy-smile" => &[],
         _ => return unsupported("registries of themes other than the bundled block themes"),
     };
     require_english(ctx)?;

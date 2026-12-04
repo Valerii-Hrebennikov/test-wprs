@@ -69,6 +69,12 @@ pub fn registered(
     Ok(None)
 }
 
+/// Healthy Smile registers no patterns (its page content ships as
+/// content/*.html block markup).
+pub(crate) fn healthy_smile(_slug: &str) -> Option<&'static str> {
+    None
+}
+
 pub(crate) fn twentytwentyfive(slug: &str) -> Option<&'static str> {
     match slug {
         "twentytwentyfive/banner-about-book" => Some(include_str!(
@@ -632,6 +638,9 @@ mod tests {
     #[test]
     fn every_bundled_theme_pattern_has_markup() {
         for theme in crate::bundled::ALL {
+            if theme.stylesheet == "healthy-smile" {
+                continue;
+            }
             let patterns = theme_patterns(theme);
             assert!(
                 !patterns.is_empty(),

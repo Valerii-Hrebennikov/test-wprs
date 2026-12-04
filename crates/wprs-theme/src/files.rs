@@ -6,6 +6,24 @@ pub fn file(theme: &str, kind: &str, slug: &str) -> Option<&'static str> {
     crate::bundled::by_stylesheet(theme).and_then(|theme| (theme.file)(kind, slug))
 }
 
+pub(crate) fn healthy_smile(kind: &str, slug: &str) -> Option<&'static str> {
+    match (kind, slug) {
+        ("wp_template", "404") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/404.html")),
+        ("wp_template", "archive") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/archive.html")),
+        ("wp_template", "front-page") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/front-page.html")),
+        ("wp_template", "home") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/home.html")),
+        ("wp_template", "index") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/index.html")),
+        ("wp_template", "page-landing") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/page-landing.html")),
+        ("wp_template", "page-service") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/page-service.html")),
+        ("wp_template", "page") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/page.html")),
+        ("wp_template", "search") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/search.html")),
+        ("wp_template", "single") => Some(include_str!("../../../wp-content/themes/healthy-smile/templates/single.html")),
+        ("wp_template_part", "footer") => Some(include_str!("../../../wp-content/themes/healthy-smile/parts/footer.html")),
+        ("wp_template_part", "header") => Some(include_str!("../../../wp-content/themes/healthy-smile/parts/header.html")),
+        _ => None,
+    }
+}
+
 pub(crate) fn twentytwentyfive(kind: &str, slug: &str) -> Option<&'static str> {
     match (kind, slug) {
         ("wp_template", "404") => Some(include_str!(
@@ -158,6 +176,19 @@ pub(crate) fn twentytwentyfour(kind: &str, slug: &str) -> Option<&'static str> {
 /// (the directory iteration order of its RecursiveDirectoryIterator).
 pub fn slugs(theme: &str, kind: &str) -> &'static [&'static str] {
     match (theme, kind) {
+        ("healthy-smile", "wp_template") => &[
+            "404",
+            "archive",
+            "front-page",
+            "home",
+            "index",
+            "page-landing",
+            "page-service",
+            "page",
+            "search",
+            "single",
+        ],
+        ("healthy-smile", "wp_template_part") => &["footer", "header"],
         ("twentytwentyfive", "wp_template") => &[
             "single",
             "page",
