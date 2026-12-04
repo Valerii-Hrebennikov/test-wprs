@@ -1,0 +1,135 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"defaultDuotone": false,
+			"defaultGradients": false,
+			"defaultPalette": false,
+			"palette": [
+				{ "slug": "petrol-950", "name": "Petrol 950", "color": "#051F23" },
+				{ "slug": "petrol-900", "name": "Petrol 900", "color": "#072B30" },
+				{ "slug": "petrol-800", "name": "Petrol 800", "color": "#0B3F45" },
+				{ "slug": "petrol-700", "name": "Petrol 700", "color": "#115459" },
+				{ "slug": "teal-700", "name": "Teal 700", "color": "#14666C" },
+				{ "slug": "teal-600", "name": "Teal 600", "color": "#1B7F86" },
+				{ "slug": "aqua-300", "name": "Aqua 300", "color": "#6FD3C7" },
+				{ "slug": "aqua-200", "name": "Aqua 200", "color": "#A8E6DE" },
+				{ "slug": "mist-100", "name": "Mist 100", "color": "#E3F3F1" },
+				{ "slug": "mist-50", "name": "Mist 50 (фон сторінки)", "color": "#F2F9F8" },
+				{ "slug": "sand-100", "name": "Sand 100", "color": "#F4EEE4" },
+				{ "slug": "sand-300", "name": "Sand 300", "color": "#E3D6C0" },
+				{ "slug": "champagne-500", "name": "Champagne 500", "color": "#C9A978" },
+				{ "slug": "coral-500", "name": "Coral 500 (CTA)", "color": "#DB5F3E" },
+				{ "slug": "coral-700", "name": "Coral 700", "color": "#BF3F2A" },
+				{ "slug": "ink-900", "name": "Ink 900 (текст)", "color": "#10272B" },
+				{ "slug": "ink-700", "name": "Ink 700", "color": "#4A5F63" },
+				{ "slug": "ink-500", "name": "Ink 500", "color": "#5F767A" },
+				{ "slug": "line-200", "name": "Line 200", "color": "#D3E2E0" },
+				{ "slug": "white", "name": "White", "color": "#FFFFFF" },
+				{ "slug": "success", "name": "Success", "color": "#12715B" },
+				{ "slug": "warning", "name": "Warning", "color": "#A15C07" },
+				{ "slug": "danger", "name": "Danger", "color": "#B42318" }
+			],
+			"gradients": [
+				{ "slug": "hero", "name": "Hero", "gradient": "linear-gradient(135deg,#072B30 0%,#0B3F45 55%,#115459 100%)" },
+				{ "slug": "cta", "name": "CTA", "gradient": "linear-gradient(135deg,#DB5F3E 0%,#BF3F2A 100%)" },
+				{ "slug": "booking", "name": "Booking", "gradient": "linear-gradient(120deg,#072B30 0%,#0F4A50 60%,#17757B 100%)" },
+				{ "slug": "icon-tile", "name": "Icon tile", "gradient": "linear-gradient(135deg,#E3F3F1,#CDEBE7)" }
+			]
+		},
+		"layout": { "contentSize": "720px", "wideSize": "1200px" },
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"units": ["px", "rem", "%", "vw"],
+			"spacingSizes": [
+				{ "slug": "20", "name": "4XS", "size": "8px" },
+				{ "slug": "30", "name": "3XS", "size": "12px" },
+				{ "slug": "40", "name": "2XS", "size": "16px" },
+				{ "slug": "50", "name": "XS", "size": "24px" },
+				{ "slug": "60", "name": "S", "size": "32px" },
+				{ "slug": "70", "name": "M", "size": "48px" },
+				{ "slug": "80", "name": "L", "size": "clamp(48px,7vw,80px)" },
+				{ "slug": "90", "name": "XL", "size": "clamp(64px,9vw,120px)" }
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "manrope", "name": "Manrope", "fontFamily": "Manrope, 'Segoe UI', system-ui, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Manrope", "fontWeight": "200 800", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/manrope-cyrillic-wght-normal.woff2"], "unicodeRange": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116" },
+						{ "fontFamily": "Manrope", "fontWeight": "200 800", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/manrope-latin-wght-normal.woff2"], "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD" }
+					]
+				},
+				{
+					"slug": "inter", "name": "Inter", "fontFamily": "Inter, 'Segoe UI', system-ui, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Inter", "fontWeight": "100 900", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/inter-cyrillic-wght-normal.woff2"], "unicodeRange": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116" },
+						{ "fontFamily": "Inter", "fontWeight": "100 900", "fontStyle": "normal", "fontDisplay": "swap", "src": ["file:./assets/fonts/inter-latin-wght-normal.woff2"], "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD" }
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "eyebrow", "name": "Eyebrow", "size": "13px" },
+				{ "slug": "small", "name": "Body S", "size": "14px" },
+				{ "slug": "medium", "name": "Body M", "size": "16px" },
+				{ "slug": "large", "name": "Body L", "size": "18px" },
+				{ "slug": "h4", "name": "H4", "size": "20px" },
+				{ "slug": "h3", "name": "H3", "size": "clamp(20px,2.2vw,24px)" },
+				{ "slug": "h2", "name": "H2", "size": "clamp(28px,3.6vw,36px)" },
+				{ "slug": "display-l", "name": "Display L", "size": "clamp(34px,4.6vw,44px)" },
+				{ "slug": "display-xl", "name": "Display XL", "size": "clamp(38px,5.6vw,56px)" }
+			]
+		},
+		"border": { "radius": true },
+		"shadow": {
+			"defaultPresets": false,
+			"presets": [
+				{ "slug": "card", "name": "Card", "shadow": "0 12px 32px -12px rgba(5,31,35,.18)" },
+				{ "slug": "cta", "name": "CTA", "shadow": "0 12px 28px -10px rgba(219,95,62,.55)" }
+			]
+		}
+	},
+	"styles": {
+		"color": { "background": "var(--wp--preset--color--mist-50)", "text": "var(--wp--preset--color--ink-900)" },
+		"typography": { "fontFamily": "var(--wp--preset--font-family--inter)", "fontSize": "var(--wp--preset--font-size--medium)", "lineHeight": "1.625" },
+		"spacing": { "blockGap": "24px", "padding": { "left": "var(--wp--preset--spacing--50)", "right": "var(--wp--preset--spacing--50)" } },
+		"elements": {
+			"heading": { "color": { "text": "var(--wp--preset--color--ink-900)" }, "typography": { "fontFamily": "var(--wp--preset--font-family--manrope)", "fontWeight": "800", "lineHeight": "1.2", "letterSpacing": "-0.01em" } },
+			"h1": { "typography": { "fontSize": "var(--wp--preset--font-size--display-xl)", "lineHeight": "1.14" } },
+			"h2": { "typography": { "fontSize": "var(--wp--preset--font-size--h2)" } },
+			"h3": { "typography": { "fontSize": "var(--wp--preset--font-size--h3)", "fontWeight": "700", "lineHeight": "1.33" } },
+			"h4": { "typography": { "fontSize": "var(--wp--preset--font-size--h4)", "fontWeight": "700" } },
+			"link": {
+				"color": { "text": "var(--wp--preset--color--teal-700)" },
+				":hover": { "color": { "text": "var(--wp--preset--color--coral-700)" } },
+				"typography": { "textDecoration": "underline" }
+			},
+			"button": {
+				"color": { "background": "var(--wp--preset--color--coral-700)", "text": "#fff" },
+				"typography": { "fontFamily": "var(--wp--preset--font-family--manrope)", "fontWeight": "800", "fontSize": "17px", "textDecoration": "none" },
+				"border": { "radius": "999px" },
+				"spacing": { "padding": { "top": "16px", "bottom": "16px", "left": "32px", "right": "32px" } },
+				":hover": { "color": { "background": "var(--wp--preset--color--coral-500)", "text": "#fff" } }
+			}
+		},
+		"blocks": {
+			"core/navigation": { "typography": { "fontSize": "var(--wp--preset--font-size--medium)" } },
+			"core/post-title": { "typography": { "fontSize": "var(--wp--preset--font-size--display-l)" } },
+			"core/image": { "border": { "radius": "24px" } },
+			"core/separator": { "color": { "text": "var(--wp--preset--color--line-200)" } },
+			"core/quote": { "border": { "left": { "color": "var(--wp--preset--color--champagne-500)", "width": "3px", "style": "solid" } }, "spacing": { "padding": { "left": "24px" } } }
+		}
+	},
+	"customTemplates": [
+		{ "name": "page-service", "title": "Сторінка послуги", "postTypes": ["page"] },
+		{ "name": "page-landing", "title": "Без шапки заголовка", "postTypes": ["page"] }
+	],
+	"templateParts": [
+		{ "name": "header", "title": "Шапка", "area": "header" },
+		{ "name": "footer", "title": "Підвал", "area": "footer" }
+	]
+}
